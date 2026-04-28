@@ -1,0 +1,367 @@
+@media (max-width: 1350px) {
+  .scroll-up {
+    width: 45px;
+  }
+
+  .header__title {
+    font-size: 60px;
+    line-height: 100%;
+  }
+
+  .menu__link,
+  .header__social-text,
+  .auth__text,
+  .header__slider {
+    font-size: 15px;
+  }
+
+  .auth__icon,
+  .social__icon {
+    width: 20px;
+  }
+
+  .logo__svg {
+    width: 95px;
+  }
+
+  .hiking__img {
+    margin-right: 50px;
+  }
+
+  .section__img {
+    width: 40%;
+    height: auto;
+  }
+
+  .footer__copyright {
+    font-size: 15px;
+  }
+
+  .footer__title {
+    font-size: 20px;
+  }
+
+  .footer__link-text {
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer__text {
+    font-size: 15px;
+  }
+
+  .footer__item {
+    margin: 10px;
+  }
+}
+
+@media (max-width: 1160px) {
+  .scroll-up {
+    width: 40px;
+  }
+
+  .header__title {
+    font-size: 65px;
+    line-height: 100%;
+  }
+
+  .section__text {
+    font-size: 15px;
+  }
+
+  .section__title {
+    font-size: 55px;
+  }
+
+  .section__number {
+    font-size: 150px;
+  }
+
+  .section__subtitle-text {
+    font-size: 13px;
+  }
+
+  .section__img {
+    width: 40%;
+    height: auto;
+  }
+
+  .get-started__content,
+  .hiking__content,
+  .destinations__content {
+    margin-left: 100px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .header__title {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 970px) {
+  .scroll-up {
+    width: 40px;
+  }
+  .header__content-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 7%;
+    gap: 30px;
+  }
+
+  .header__social-text {
+    writing-mode: horizontal-tb;
+  }
+  .header__social,
+  .social {
+    display: flex;
+    flex-direction: row;
+    order: 3;
+  }
+
+  .header__center {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+  }
+
+  .header__slider {
+    display: none;
+  }
+
+  .header__content-inner:first-child {
+    order: 3;
+  }
+
+  .footer__copyright {
+    font-size: 12px;
+  }
+
+  .footer__title {
+    font-size: 16px;
+  }
+
+  .footer__link-text {
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer__text {
+    font-size: 13px;
+  }
+
+  .footer__item {
+    margin: 8px;
+  }
+}
+
+@media (max-width: 830px) {
+  .scroll-up {
+    width: 30px;
+  }
+  .header__title {
+    font-size: 60px;
+  }
+
+  .section__number {
+    font-size: 80px;
+  }
+
+  .get-started__content,
+  .hiking__content,
+  .destinations__content {
+    margin-left: 50px;
+  }
+
+  .section__title {
+    font-size: 40px;
+  }
+
+  .section__text {
+    font-size: 18px;
+  }
+
+  .section__subtitle-text {
+    font-size: 12px;
+  }
+
+  .get-started__img,
+  .hiking__img,
+  .destinations__img {
+    display: none;
+  }
+
+  .get-started__content,
+  .header__content,
+  .destinations__content {
+    width: 100%;
+  }
+
+  .section__link {
+    font-size: 14px;
+  }
+
+  .get-started__arrow {
+    width: 20px;
+  }
+
+  .get-started__inner {
+    margin-top: 500px;
+  }
+
+  .footer__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .footer__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 230px;
+  }
+
+  .footer__links {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+  }
+
+  .footer__link {
+    text-align: center;
+  }
+
+  .footer__list {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    text-align: center;
+  }
+
+  .footer__text {
+    text-align: center;
+  }
+
+  .footer__item {
+    margin: 5px;
+  }
+
+  .footer__title {
+    display: inline-block;
+    width: 170px;
+    text-align: center;
+    font-size: 17px;
+  }
+
+  .footer__link-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 570px) {
+  .scroll-up {
+    width: 30px;
+  }
+  .menu__list {
+    display: flex;
+    gap: 10px;
+  }
+
+  .header__title {
+    font-size: 45px;
+  }
+
+  .header__subtitle {
+    font-size: 13px;
+  }
+
+  .menu__link {
+    font-size: 10px;
+  }
+
+  .auth__text {
+    display: none;
+  }
+
+  .auth__icon {
+    width: 25px;
+  }
+
+  .header__social-text {
+    font-size: 14px;
+  }
+
+  .social__icon {
+    width: 14px;
+  }
+
+  .header__social {
+    display: flex;
+    align-items: center;
+  }
+
+  .get-started__inner {
+    margin-top: 200px;
+  }
+
+  .get-started__content,
+  .hiking__content,
+  .destinations__content {
+    margin-left: 20px;
+  }
+
+  .section__text {
+    font-size: 16px;
+  }
+
+  .section__title {
+    font-size: 35px;
+  }
+
+  .footer__title {
+    font-size: 15px;
+  }
+
+  .footer__link-text {
+    font-size: 13px;
+  }
+
+  .footer__item {
+    margin: 2px;
+  }
+
+  .footer__links {
+    margin-top: 20px;
+  }
+
+  .footer__info {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .footer__inner {
+    gap: 10px;
+  }
+
+  .footer__title {
+    width: 140px;
+  }
+
+  .footer__text {
+    text-align: center;
+  }
+
+  .modal__content {
+    max-width: 90%;
+  }
+}
